@@ -1,0 +1,2 @@
+Hi! This is my first time using git and github and now I understand how useful this is. 
+I initially thought that this wasn't necessary since I can just save and undo. But finally I understand how this works and why this is the most crucial thing to learn
